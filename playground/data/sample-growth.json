@@ -1,0 +1,523 @@
+{
+ "name": "Sample growth portfolio",
+ "currency": "USD",
+ "asOf": "2026-12-01",
+ "note": "Made-up sample data for building cards. Not real holdings, not advice.",
+ "totals": {
+  "value": 65219.8,
+  "cost": 41260,
+  "gain": 23959.8,
+  "gainPct": 58.07,
+  "dayChange": -767.73,
+  "dayChangePct": -1.16,
+  "annualIncome": 183.75
+ },
+ "holdings": [
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "sector": "Technology",
+   "country": "US",
+   "currency": "USD",
+   "shares": 25,
+   "avgCost": 310,
+   "price": 428.1,
+   "value": 10702.5,
+   "cost": 7750,
+   "gain": 2952.5,
+   "gainPct": 38.1,
+   "dayChangePct": -2.09,
+   "dividendYield": 0.007,
+   "annualIncome": 74.92,
+   "thesis": {
+    "status": "intact",
+    "summary": "Cloud and AI keep compounding."
+   },
+   "weight": 0.1641
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "sector": "Consumer Discretionary",
+   "country": "US",
+   "currency": "USD",
+   "shares": 40,
+   "avgCost": 140,
+   "price": 212.4,
+   "value": 8496.0,
+   "cost": 5600,
+   "gain": 2896.0,
+   "gainPct": 51.71,
+   "dayChangePct": 0.91,
+   "dividendYield": 0,
+   "annualIncome": 0.0,
+   "thesis": {
+    "status": "watch",
+    "summary": "Retail margins need to keep improving."
+   },
+   "weight": 0.1303
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "sector": "Communication Services",
+   "country": "US",
+   "currency": "USD",
+   "shares": 9,
+   "avgCost": 410,
+   "price": 890.2,
+   "value": 8011.8,
+   "cost": 3690,
+   "gain": 4321.8,
+   "gainPct": 117.12,
+   "dayChangePct": -2.78,
+   "dividendYield": 0,
+   "annualIncome": 0.0,
+   "thesis": {
+    "status": "intact",
+    "summary": "Pricing power plus ads tier."
+   },
+   "weight": 0.1228
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "sector": "Technology",
+   "country": "US",
+   "currency": "USD",
+   "shares": 60,
+   "avgCost": 62,
+   "price": 128.5,
+   "value": 7710.0,
+   "cost": 3720,
+   "gain": 3990.0,
+   "gainPct": 107.26,
+   "dayChangePct": -1.06,
+   "dividendYield": 0.0003,
+   "annualIncome": 2.31,
+   "thesis": {
+    "status": "intact",
+    "summary": "Data-centre demand stays ahead of supply."
+   },
+   "weight": 0.1182
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "sector": "Communication Services",
+   "country": "US",
+   "currency": "USD",
+   "shares": 35,
+   "avgCost": 128,
+   "price": 176.9,
+   "value": 6191.5,
+   "cost": 4480,
+   "gain": 1711.5,
+   "gainPct": 38.2,
+   "dayChangePct": -2.57,
+   "dividendYield": 0.0045,
+   "annualIncome": 27.86,
+   "thesis": {
+    "status": "intact",
+    "summary": "Search holds while cloud grows."
+   },
+   "weight": 0.0949
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML",
+   "sector": "Technology",
+   "country": "NL",
+   "currency": "USD",
+   "shares": 8,
+   "avgCost": 690,
+   "price": 735.5,
+   "value": 5884.0,
+   "cost": 5520,
+   "gain": 364.0,
+   "gainPct": 6.59,
+   "dayChangePct": 0.04,
+   "dividendYield": 0.009,
+   "annualIncome": 52.96,
+   "thesis": {
+    "status": "watch",
+    "summary": "Export rules could cap China sales."
+   },
+   "weight": 0.0902
+  },
+  {
+   "ticker": "UBER",
+   "name": "Uber",
+   "sector": "Industrials",
+   "country": "US",
+   "currency": "USD",
+   "shares": 70,
+   "avgCost": 48,
+   "price": 71.3,
+   "value": 4991.0,
+   "cost": 3360,
+   "gain": 1631.0,
+   "gainPct": 48.54,
+   "dayChangePct": -0.81,
+   "dividendYield": 0,
+   "annualIncome": 0.0,
+   "thesis": {
+    "status": "broken",
+    "summary": "Expected margins by now; not there."
+   },
+   "weight": 0.0765
+  },
+  {
+   "ticker": "SHOP",
+   "name": "Shopify",
+   "sector": "Technology",
+   "country": "CA",
+   "currency": "USD",
+   "shares": 45,
+   "avgCost": 62,
+   "price": 104.2,
+   "value": 4689.0,
+   "cost": 2790,
+   "gain": 1899.0,
+   "gainPct": 68.06,
+   "dayChangePct": 0.22,
+   "dividendYield": 0,
+   "annualIncome": 0.0,
+   "thesis": {
+    "status": "none",
+    "summary": ""
+   },
+   "weight": 0.0719
+  },
+  {
+   "ticker": "VST",
+   "name": "Vistra",
+   "sector": "Utilities",
+   "country": "US",
+   "currency": "USD",
+   "shares": 30,
+   "avgCost": 61,
+   "price": 142.8,
+   "value": 4284.0,
+   "cost": 1830,
+   "gain": 2454.0,
+   "gainPct": 134.1,
+   "dayChangePct": -0.4,
+   "dividendYield": 0.006,
+   "annualIncome": 25.7,
+   "thesis": {
+    "status": "none",
+    "summary": ""
+   },
+   "weight": 0.0657
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "sector": "Technology",
+   "country": "US",
+   "currency": "USD",
+   "shares": 12,
+   "avgCost": 210,
+   "price": 355.0,
+   "value": 4260.0,
+   "cost": 2520,
+   "gain": 1740.0,
+   "gainPct": 69.05,
+   "dayChangePct": -2.65,
+   "dividendYield": 0,
+   "annualIncome": 0.0,
+   "thesis": {
+    "status": "intact",
+    "summary": "Security spend is sticky."
+   },
+   "weight": 0.0653
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Technology",
+   "weight": 0.5097
+  },
+  {
+   "sector": "Communication Services",
+   "weight": 0.2177
+  },
+  {
+   "sector": "Consumer Discretionary",
+   "weight": 0.1303
+  },
+  {
+   "sector": "Industrials",
+   "weight": 0.0765
+  },
+  {
+   "sector": "Utilities",
+   "weight": 0.0657
+  }
+ ],
+ "history": [
+  {
+   "date": "2025-12-01",
+   "value": 64624.93
+  },
+  {
+   "date": "2025-12-08",
+   "value": 64993.71
+  },
+  {
+   "date": "2025-12-15",
+   "value": 62958.03
+  },
+  {
+   "date": "2025-12-22",
+   "value": 64160.84
+  },
+  {
+   "date": "2025-12-29",
+   "value": 64938.97
+  },
+  {
+   "date": "2026-01-05",
+   "value": 65716.7
+  },
+  {
+   "date": "2026-01-12",
+   "value": 63625.11
+  },
+  {
+   "date": "2026-01-19",
+   "value": 61533.26
+  },
+  {
+   "date": "2026-01-26",
+   "value": 60561.51
+  },
+  {
+   "date": "2026-02-02",
+   "value": 60115.55
+  },
+  {
+   "date": "2026-02-09",
+   "value": 60603.02
+  },
+  {
+   "date": "2026-02-16",
+   "value": 60668.58
+  },
+  {
+   "date": "2026-02-23",
+   "value": 61422.05
+  },
+  {
+   "date": "2026-03-02",
+   "value": 60755.95
+  },
+  {
+   "date": "2026-03-09",
+   "value": 61252.57
+  },
+  {
+   "date": "2026-03-16",
+   "value": 61857.94
+  },
+  {
+   "date": "2026-03-23",
+   "value": 61163.72
+  },
+  {
+   "date": "2026-03-30",
+   "value": 63387.06
+  },
+  {
+   "date": "2026-04-06",
+   "value": 64219.47
+  },
+  {
+   "date": "2026-04-13",
+   "value": 65885.33
+  },
+  {
+   "date": "2026-04-20",
+   "value": 65199.68
+  },
+  {
+   "date": "2026-04-27",
+   "value": 64365.76
+  },
+  {
+   "date": "2026-05-04",
+   "value": 64051.59
+  },
+  {
+   "date": "2026-05-11",
+   "value": 64043.37
+  },
+  {
+   "date": "2026-05-18",
+   "value": 64981.06
+  },
+  {
+   "date": "2026-05-25",
+   "value": 65433.89
+  },
+  {
+   "date": "2026-06-01",
+   "value": 64979.31
+  },
+  {
+   "date": "2026-06-08",
+   "value": 63865.68
+  },
+  {
+   "date": "2026-06-15",
+   "value": 63328.45
+  },
+  {
+   "date": "2026-06-22",
+   "value": 65001.49
+  },
+  {
+   "date": "2026-06-29",
+   "value": 64081.14
+  },
+  {
+   "date": "2026-07-06",
+   "value": 64522.99
+  },
+  {
+   "date": "2026-07-13",
+   "value": 65202.44
+  },
+  {
+   "date": "2026-07-20",
+   "value": 63390.15
+  },
+  {
+   "date": "2026-07-27",
+   "value": 63578.39
+  },
+  {
+   "date": "2026-08-03",
+   "value": 65366.52
+  },
+  {
+   "date": "2026-08-10",
+   "value": 62863.81
+  },
+  {
+   "date": "2026-08-17",
+   "value": 62585.21
+  },
+  {
+   "date": "2026-08-24",
+   "value": 62577.53
+  },
+  {
+   "date": "2026-08-31",
+   "value": 61679.84
+  },
+  {
+   "date": "2026-09-07",
+   "value": 62416.78
+  },
+  {
+   "date": "2026-09-14",
+   "value": 62463.86
+  },
+  {
+   "date": "2026-09-21",
+   "value": 60759.03
+  },
+  {
+   "date": "2026-09-28",
+   "value": 61886.53
+  },
+  {
+   "date": "2026-10-05",
+   "value": 62838.76
+  },
+  {
+   "date": "2026-10-12",
+   "value": 64153.15
+  },
+  {
+   "date": "2026-10-19",
+   "value": 66129.83
+  },
+  {
+   "date": "2026-10-26",
+   "value": 66741.19
+  },
+  {
+   "date": "2026-11-02",
+   "value": 67033.89
+  },
+  {
+   "date": "2026-11-09",
+   "value": 65426.19
+  },
+  {
+   "date": "2026-11-16",
+   "value": 66362.36
+  },
+  {
+   "date": "2026-11-23",
+   "value": 65683.13
+  },
+  {
+   "date": "2026-11-30",
+   "value": 65219.8
+  }
+ ],
+ "incomeByMonth": [
+  {
+   "month": "2027-01",
+   "amount": 14.63
+  },
+  {
+   "month": "2027-02",
+   "amount": 12.65
+  },
+  {
+   "month": "2027-03",
+   "amount": 18.8
+  },
+  {
+   "month": "2027-04",
+   "amount": 20.48
+  },
+  {
+   "month": "2027-05",
+   "amount": 12.94
+  },
+  {
+   "month": "2027-06",
+   "amount": 15.98
+  },
+  {
+   "month": "2027-07",
+   "amount": 6.31
+  },
+  {
+   "month": "2027-08",
+   "amount": 16.58
+  },
+  {
+   "month": "2027-09",
+   "amount": 15.71
+  },
+  {
+   "month": "2027-10",
+   "amount": 21.25
+  },
+  {
+   "month": "2027-11",
+   "amount": 18.51
+  },
+  {
+   "month": "2027-12",
+   "amount": 9.9
+  }
+ ]
+}

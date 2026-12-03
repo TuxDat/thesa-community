@@ -1,0 +1,579 @@
+{
+ "name": "Sample income portfolio",
+ "currency": "USD",
+ "asOf": "2026-12-01",
+ "note": "Made-up sample data for building cards. Not real holdings, not advice.",
+ "totals": {
+  "value": 74645.0,
+  "cost": 66750.0,
+  "gain": 7895.0,
+  "gainPct": 11.83,
+  "dayChange": -17.55,
+  "dayChangePct": -0.02,
+  "annualIncome": 3297.69
+ },
+ "holdings": [
+  {
+   "ticker": "ENB",
+   "name": "Enbridge",
+   "sector": "Energy",
+   "country": "CA",
+   "currency": "USD",
+   "shares": 220,
+   "avgCost": 34.5,
+   "price": 44.9,
+   "value": 9878.0,
+   "cost": 7590.0,
+   "gain": 2288.0,
+   "gainPct": 30.14,
+   "dayChangePct": -0.29,
+   "dividendYield": 0.061,
+   "annualIncome": 602.56,
+   "thesis": {
+    "status": "intact",
+    "summary": "Pipelines pay through cycles."
+   },
+   "weight": 0.1323
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron",
+   "sector": "Energy",
+   "country": "US",
+   "currency": "USD",
+   "shares": 45,
+   "avgCost": 148,
+   "price": 156.4,
+   "value": 7038.0,
+   "cost": 6660,
+   "gain": 378.0,
+   "gainPct": 5.68,
+   "dayChangePct": -1.89,
+   "dividendYield": 0.041,
+   "annualIncome": 288.56,
+   "thesis": {
+    "status": "intact",
+    "summary": "Low-cost barrels, disciplined buybacks."
+   },
+   "weight": 0.0943
+  },
+  {
+   "ticker": "O",
+   "name": "Realty Income",
+   "sector": "Real Estate",
+   "country": "US",
+   "currency": "USD",
+   "shares": 120,
+   "avgCost": 58,
+   "price": 57.1,
+   "value": 6852.0,
+   "cost": 6960,
+   "gain": -108.0,
+   "gainPct": -1.55,
+   "dayChangePct": 2.55,
+   "dividendYield": 0.055,
+   "annualIncome": 376.86,
+   "thesis": {
+    "status": "watch",
+    "summary": "Rates matter for REITs."
+   },
+   "weight": 0.0918
+  },
+  {
+   "ticker": "VZ",
+   "name": "Verizon",
+   "sector": "Communication Services",
+   "country": "US",
+   "currency": "USD",
+   "shares": 150,
+   "avgCost": 38,
+   "price": 42.6,
+   "value": 6390.0,
+   "cost": 5700,
+   "gain": 690.0,
+   "gainPct": 12.11,
+   "dayChangePct": 0.52,
+   "dividendYield": 0.063,
+   "annualIncome": 402.57,
+   "thesis": {
+    "status": "broken",
+    "summary": "Debt growing faster than cash flow."
+   },
+   "weight": 0.0856
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "sector": "Health Care",
+   "country": "US",
+   "currency": "USD",
+   "shares": 40,
+   "avgCost": 158,
+   "price": 154.2,
+   "value": 6168.0,
+   "cost": 6320,
+   "gain": -152.0,
+   "gainPct": -2.41,
+   "dayChangePct": 0.36,
+   "dividendYield": 0.032,
+   "annualIncome": 197.38,
+   "thesis": {
+    "status": "intact",
+    "summary": "Dividend King, steady raises."
+   },
+   "weight": 0.0826
+  },
+  {
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "sector": "Consumer Staples",
+   "country": "US",
+   "currency": "USD",
+   "shares": 35,
+   "avgCost": 140,
+   "price": 169.8,
+   "value": 5943.0,
+   "cost": 4900,
+   "gain": 1043.0,
+   "gainPct": 21.29,
+   "dayChangePct": -0.21,
+   "dividendYield": 0.024,
+   "annualIncome": 142.63,
+   "thesis": {
+    "status": "intact",
+    "summary": "Brands hold pricing."
+   },
+   "weight": 0.0796
+  },
+  {
+   "ticker": "SCHD",
+   "name": "Schwab US Dividend ETF",
+   "sector": "ETF",
+   "country": "US",
+   "currency": "USD",
+   "shares": 200,
+   "avgCost": 25,
+   "price": 28.4,
+   "value": 5680.0,
+   "cost": 5000,
+   "gain": 680.0,
+   "gainPct": 13.6,
+   "dayChangePct": -1.18,
+   "dividendYield": 0.036,
+   "annualIncome": 204.48,
+   "thesis": {
+    "status": "none",
+    "summary": ""
+   },
+   "weight": 0.0761
+  },
+  {
+   "ticker": "BNS",
+   "name": "Bank of Nova Scotia",
+   "sector": "Financials",
+   "country": "CA",
+   "currency": "USD",
+   "shares": 110,
+   "avgCost": 46,
+   "price": 51.3,
+   "value": 5643.0,
+   "cost": 5060,
+   "gain": 583.0,
+   "gainPct": 11.52,
+   "dayChangePct": 0.05,
+   "dividendYield": 0.06,
+   "annualIncome": 338.58,
+   "thesis": {
+    "status": "watch",
+    "summary": "Turnaround in Latin America."
+   },
+   "weight": 0.0756
+  },
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie",
+   "sector": "Health Care",
+   "country": "US",
+   "currency": "USD",
+   "shares": 30,
+   "avgCost": 140,
+   "price": 186.3,
+   "value": 5589.0,
+   "cost": 4200,
+   "gain": 1389.0,
+   "gainPct": 33.07,
+   "dayChangePct": -2.44,
+   "dividendYield": 0.034,
+   "annualIncome": 190.03,
+   "thesis": {
+    "status": "intact",
+    "summary": "New drugs replace Humira."
+   },
+   "weight": 0.0749
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "sector": "Consumer Staples",
+   "country": "US",
+   "currency": "USD",
+   "shares": 80,
+   "avgCost": 58,
+   "price": 69.4,
+   "value": 5552.0,
+   "cost": 4640,
+   "gain": 912.0,
+   "gainPct": 19.66,
+   "dayChangePct": 0.07,
+   "dividendYield": 0.028,
+   "annualIncome": 155.46,
+   "thesis": {
+    "status": "none",
+    "summary": ""
+   },
+   "weight": 0.0744
+  },
+  {
+   "ticker": "TD",
+   "name": "TD Bank",
+   "sector": "Financials",
+   "country": "CA",
+   "currency": "USD",
+   "shares": 90,
+   "avgCost": 60,
+   "price": 58.2,
+   "value": 5238.0,
+   "cost": 5400,
+   "gain": -162.0,
+   "gainPct": -3.0,
+   "dayChangePct": 0.78,
+   "dividendYield": 0.052,
+   "annualIncome": 272.38,
+   "thesis": {
+    "status": "watch",
+    "summary": "US growth paused by regulators."
+   },
+   "weight": 0.0702
+  },
+  {
+   "ticker": "NEE",
+   "name": "NextEra Energy",
+   "sector": "Utilities",
+   "country": "US",
+   "currency": "USD",
+   "shares": 60,
+   "avgCost": 72,
+   "price": 77.9,
+   "value": 4674.0,
+   "cost": 4320,
+   "gain": 354.0,
+   "gainPct": 8.19,
+   "dayChangePct": 1.76,
+   "dividendYield": 0.027,
+   "annualIncome": 126.2,
+   "thesis": {
+    "status": "intact",
+    "summary": "Renewables build-out."
+   },
+   "weight": 0.0626
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Energy",
+   "weight": 0.2266
+  },
+  {
+   "sector": "Health Care",
+   "weight": 0.1575
+  },
+  {
+   "sector": "Consumer Staples",
+   "weight": 0.154
+  },
+  {
+   "sector": "Financials",
+   "weight": 0.1458
+  },
+  {
+   "sector": "Real Estate",
+   "weight": 0.0918
+  },
+  {
+   "sector": "Communication Services",
+   "weight": 0.0856
+  },
+  {
+   "sector": "ETF",
+   "weight": 0.0761
+  },
+  {
+   "sector": "Utilities",
+   "weight": 0.0626
+  }
+ ],
+ "history": [
+  {
+   "date": "2025-12-01",
+   "value": 57664.07
+  },
+  {
+   "date": "2025-12-08",
+   "value": 58912.45
+  },
+  {
+   "date": "2025-12-15",
+   "value": 58910.35
+  },
+  {
+   "date": "2025-12-22",
+   "value": 58705.06
+  },
+  {
+   "date": "2025-12-29",
+   "value": 61840.53
+  },
+  {
+   "date": "2026-01-05",
+   "value": 61607.02
+  },
+  {
+   "date": "2026-01-12",
+   "value": 60763.08
+  },
+  {
+   "date": "2026-01-19",
+   "value": 59501.22
+  },
+  {
+   "date": "2026-01-26",
+   "value": 59733.83
+  },
+  {
+   "date": "2026-02-02",
+   "value": 60026.9
+  },
+  {
+   "date": "2026-02-09",
+   "value": 59732.93
+  },
+  {
+   "date": "2026-02-16",
+   "value": 59778.13
+  },
+  {
+   "date": "2026-02-23",
+   "value": 60224.19
+  },
+  {
+   "date": "2026-03-02",
+   "value": 61178.62
+  },
+  {
+   "date": "2026-03-09",
+   "value": 62642.99
+  },
+  {
+   "date": "2026-03-16",
+   "value": 63031.15
+  },
+  {
+   "date": "2026-03-23",
+   "value": 60900.97
+  },
+  {
+   "date": "2026-03-30",
+   "value": 61877.49
+  },
+  {
+   "date": "2026-04-06",
+   "value": 60244.3
+  },
+  {
+   "date": "2026-04-13",
+   "value": 60158.25
+  },
+  {
+   "date": "2026-04-20",
+   "value": 58505.34
+  },
+  {
+   "date": "2026-04-27",
+   "value": 58624.81
+  },
+  {
+   "date": "2026-05-04",
+   "value": 57829.2
+  },
+  {
+   "date": "2026-05-11",
+   "value": 58192.23
+  },
+  {
+   "date": "2026-05-18",
+   "value": 62149.66
+  },
+  {
+   "date": "2026-05-25",
+   "value": 62213.55
+  },
+  {
+   "date": "2026-06-01",
+   "value": 63386.05
+  },
+  {
+   "date": "2026-06-08",
+   "value": 61835.22
+  },
+  {
+   "date": "2026-06-15",
+   "value": 61602.65
+  },
+  {
+   "date": "2026-06-22",
+   "value": 62542.07
+  },
+  {
+   "date": "2026-06-29",
+   "value": 62551.24
+  },
+  {
+   "date": "2026-07-06",
+   "value": 63139.45
+  },
+  {
+   "date": "2026-07-13",
+   "value": 63396.21
+  },
+  {
+   "date": "2026-07-20",
+   "value": 62247.3
+  },
+  {
+   "date": "2026-07-27",
+   "value": 63073.63
+  },
+  {
+   "date": "2026-08-03",
+   "value": 62175.43
+  },
+  {
+   "date": "2026-08-10",
+   "value": 64627.32
+  },
+  {
+   "date": "2026-08-17",
+   "value": 64103.57
+  },
+  {
+   "date": "2026-08-24",
+   "value": 65111.4
+  },
+  {
+   "date": "2026-08-31",
+   "value": 65244.68
+  },
+  {
+   "date": "2026-09-07",
+   "value": 66617.99
+  },
+  {
+   "date": "2026-09-14",
+   "value": 65948.95
+  },
+  {
+   "date": "2026-09-21",
+   "value": 67398.33
+  },
+  {
+   "date": "2026-09-28",
+   "value": 67366.11
+  },
+  {
+   "date": "2026-10-05",
+   "value": 69202.93
+  },
+  {
+   "date": "2026-10-12",
+   "value": 70205.25
+  },
+  {
+   "date": "2026-10-19",
+   "value": 70544.06
+  },
+  {
+   "date": "2026-10-26",
+   "value": 69584.26
+  },
+  {
+   "date": "2026-11-02",
+   "value": 70791.96
+  },
+  {
+   "date": "2026-11-09",
+   "value": 71596.38
+  },
+  {
+   "date": "2026-11-16",
+   "value": 74090.65
+  },
+  {
+   "date": "2026-11-23",
+   "value": 73680.14
+  },
+  {
+   "date": "2026-11-30",
+   "value": 74645.0
+  }
+ ],
+ "incomeByMonth": [
+  {
+   "month": "2027-01",
+   "amount": 171.0
+  },
+  {
+   "month": "2027-02",
+   "amount": 154.8
+  },
+  {
+   "month": "2027-03",
+   "amount": 444.98
+  },
+  {
+   "month": "2027-04",
+   "amount": 201.17
+  },
+  {
+   "month": "2027-05",
+   "amount": 351.4
+  },
+  {
+   "month": "2027-06",
+   "amount": 307.36
+  },
+  {
+   "month": "2027-07",
+   "amount": 206.29
+  },
+  {
+   "month": "2027-08",
+   "amount": 419.34
+  },
+  {
+   "month": "2027-09",
+   "amount": 182.78
+  },
+  {
+   "month": "2027-10",
+   "amount": 384.63
+  },
+  {
+   "month": "2027-11",
+   "amount": 177.09
+  },
+  {
+   "month": "2027-12",
+   "amount": 296.86
+  }
+ ]
+}

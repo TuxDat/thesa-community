@@ -11,3 +11,6 @@ documentation:
 automation:
   - changed-files:
       - any-glob-to-any-file: [".github/**", "scripts/**", "package.json"]
+card:
+  - changed-files:
+      - any-glob-to-any-file: ["cards/**", "playground/**"]

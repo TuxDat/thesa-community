@@ -29,6 +29,10 @@ Open the Macro Simulator at [trythesa.com](https://trythesa.com), set the dials,
 - Titles must be unique.
 - By contributing a scenario, you agree to share it under [CC BY 4.0](scenarios/LICENSE.md). Code contributions are under the [MIT licence](LICENSE).
 
+### Dashboard cards
+
+Build and preview cards in the playground (`cd playground && npm install && npm run dev`). The full guide, including the data each card receives and the rules, is in [cards/README.md](cards/README.md). Before opening a pull request, run `node scripts/check-cards.mjs` from the repository root and `npm test` from `playground/`. Cards are contributed under the MIT licence.
+
 ### Calculator changes
 
 Keep the calculators free of dependencies, and add a test in `test/` for any change to the maths. If a change affects the numbers people see on trythesa.com, explain why in the pull request.

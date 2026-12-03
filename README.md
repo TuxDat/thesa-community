@@ -2,10 +2,11 @@
 
 Open pieces of [Thesa](https://trythesa.com), the portfolio tracker that knows why you own each holding and what could hit it.
 
-This repository holds two things anyone can read, use and improve:
+This repository holds three things anyone can read, use and improve:
 
 1. **Community scenarios** for Thesa's Macro Simulator: "what if" settings for rates, oil, copper, gold, the US dollar and the stock market. Approved scenarios appear on [trythesa.com/community](https://trythesa.com/community), where anyone can run them on a portfolio.
 2. **The maths behind Thesa's free calculators:** the [dividend calculator](https://trythesa.com/dividend-calculator), the [dividend income planner](https://trythesa.com/dividend-income) and the [withholding tax calculator](https://trythesa.com/withholding-tax-calculator), in plain JavaScript with tests.
+3. **Dashboard cards:** small React components that draw something from a portfolio. Build one in the [card playground](cards/README.md) on made-up sample data; approved cards can be switched on in Thesa's dashboard. No investing knowledge needed.
 
 The Thesa app itself is not in this repository.
 
@@ -60,13 +61,24 @@ canadaByAccount(20000, 3).tfsaLostPerYear;   // 90
 There are no dependencies. Node 18 or newer is all you need:
 
 ```bash
-node scripts/validate.mjs   # check every scenario
-node --test                 # run the tests
+node scripts/validate.mjs      # check every scenario
+node scripts/check-cards.mjs   # check every dashboard card
+node --test                    # run the tests
 ```
+
+## Build a dashboard card
+
+```bash
+cd playground
+npm install
+npm run dev     # http://localhost:5173
+```
+
+Start with [cards/README.md](cards/README.md).
 
 ## Licences
 
-- Code: [MIT](LICENSE)
+- Code, including dashboard cards: [MIT](LICENSE)
 - Scenarios: [CC BY 4.0](scenarios/LICENSE.md)
 
 ## Not advice

@@ -1,0 +1,21 @@
+{
+  "name": "thesa-card-playground",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Build and preview Thesa dashboard cards on sample portfolios.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "node build.mjs dev",
+    "build": "node build.mjs build",
+    "test": "node build.mjs test"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "engines": { "node": ">=18" }
+}

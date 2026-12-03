@@ -6,6 +6,7 @@
   "license": "MIT",
   "scripts": {
     "validate": "node scripts/validate.mjs",
+    "cards": "node scripts/check-cards.mjs",
     "test": "node --test",
     "sql": "node scripts/to-sql.mjs"
   },
