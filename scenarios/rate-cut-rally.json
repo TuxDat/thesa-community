@@ -1,0 +1,14 @@
+{
+  "id": "rate-cut-rally",
+  "title": "Rate-cut rally",
+  "author": "Thesa team",
+  "story": "Central banks cut faster than expected. Long bonds and growth stocks lift; the loonie softens.",
+  "dials": {
+    "ten_year_yield_pct": 2.5,
+    "oil_usd": 72,
+    "copper_change_pct": 5,
+    "gold_change_pct": 5,
+    "usd_cad": 1.42,
+    "market_return_pct": 12
+  }
+}

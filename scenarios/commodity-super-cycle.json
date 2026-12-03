@@ -1,0 +1,14 @@
+{
+  "id": "commodity-super-cycle",
+  "title": "Commodity super-cycle",
+  "author": "Thesa team",
+  "story": "Oil, copper and gold all run hot while rates climb. Great for miners and energy, hard on everything rate-sensitive.",
+  "dials": {
+    "ten_year_yield_pct": 7.5,
+    "oil_usd": 155,
+    "copper_change_pct": 25,
+    "gold_change_pct": 30,
+    "usd_cad": 1.30,
+    "market_return_pct": -4
+  }
+}

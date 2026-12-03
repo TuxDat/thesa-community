@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/TuxDat/thesa-community/schema/scenario.schema.json",
+  "title": "Thesa community scenario",
+  "description": "Six macro dial settings plus a short name and story. The full rules (including the no-advice text check) are in scripts/rules.mjs.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "author",
+    "dials"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Same as the file name, without .json"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 60
+    },
+    "author": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 30
+    },
+    "story": {
+      "type": "string",
+      "maxLength": 280
+    },
+    "dials": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "ten_year_yield_pct",
+        "oil_usd",
+        "copper_change_pct",
+        "gold_change_pct",
+        "usd_cad",
+        "market_return_pct"
+      ],
+      "properties": {
+        "ten_year_yield_pct": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 8,
+          "description": "10-year yield (%)"
+        },
+        "oil_usd": {
+          "type": "number",
+          "minimum": 30,
+          "maximum": 160,
+          "description": "Oil, WTI (US$ per barrel)"
+        },
+        "copper_change_pct": {
+          "type": "number",
+          "minimum": -50,
+          "maximum": 60,
+          "description": "Copper (% vs today)"
+        },
+        "gold_change_pct": {
+          "type": "number",
+          "minimum": -50,
+          "maximum": 80,
+          "description": "Gold (% vs today)"
+        },
+        "usd_cad": {
+          "type": "number",
+          "minimum": 1.15,
+          "maximum": 1.6,
+          "description": "USD/CAD exchange rate"
+        },
+        "market_return_pct": {
+          "type": "number",
+          "minimum": -10,
+          "maximum": 15,
+          "description": "Stock market (% per year)"
+        }
+      }
+    }
+  }
+}

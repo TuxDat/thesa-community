@@ -1,0 +1,13 @@
+{
+  "name": "thesa-community",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Community scenarios for the Thesa Macro Simulator and the maths behind Thesa's free dividend calculators.",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test",
+    "sql": "node scripts/to-sql.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

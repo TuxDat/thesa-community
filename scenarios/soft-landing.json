@@ -1,0 +1,14 @@
+{
+  "id": "soft-landing",
+  "title": "Soft landing",
+  "author": "Thesa team",
+  "story": "Inflation cools, rates ease, growth holds up. The calm scenario most forecasts hope for.",
+  "dials": {
+    "ten_year_yield_pct": 3.5,
+    "oil_usd": 70,
+    "copper_change_pct": 0,
+    "gold_change_pct": 0,
+    "usd_cad": 1.38,
+    "market_return_pct": 9
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "risk-off-recession",
+  "title": "Risk-off recession",
+  "author": "Thesa team",
+  "story": "Demand slumps, oil and copper fall, gold holds, and the US dollar strengthens as money runs for safety.",
+  "dials": {
+    "ten_year_yield_pct": 3.0,
+    "oil_usd": 50,
+    "copper_change_pct": -25,
+    "gold_change_pct": 8,
+    "usd_cad": 1.48,
+    "market_return_pct": -7
+  }
+}

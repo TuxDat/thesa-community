@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ideas for the Thesa app
+    url: https://trythesa.com/community
+    about: Feature ideas and votes live on the Community page in the app.
+  - name: Account or privacy questions
+    url: mailto:support@trythesa.com
+    about: Please email us — never post account details in a public issue.

@@ -1,0 +1,23 @@
+name: Suggest a scenario (no coding needed)
+description: Describe a macro world and we'll turn it into a scenario file.
+title: "Scenario: "
+labels: [scenario]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe a world, not a trade — no tickers, links, or buy/sell calls. Easiest of all: build it in the Macro Simulator at trythesa.com and press **Share this scenario with the community**.
+  - type: input
+    id: title
+    attributes: { label: Name (3–60 characters), placeholder: Oil shock + rate cuts }
+    validations: { required: true }
+  - type: textarea
+    id: story
+    attributes: { label: The story (up to 280 characters), placeholder: A supply shock pushes oil up while central banks cut to support growth. }
+  - type: input
+    id: dials
+    attributes:
+      label: Dials
+      description: "10-year yield 1–8% · Oil $30–160 · Copper −50 to +60% · Gold −50 to +80% · USD/CAD 1.15–1.60 · Market −10 to +15%/yr"
+      placeholder: "yield 4.5, oil 130, copper 0, gold +10, USD/CAD 1.40, market -3"
+    validations: { required: true }

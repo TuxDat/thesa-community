@@ -1,0 +1,14 @@
+{
+  "id": "strong-loonie",
+  "title": "Strong loonie",
+  "author": "Thesa team",
+  "story": "Oil climbs and the Canadian dollar strengthens: US holdings shrink when counted in CAD.",
+  "dials": {
+    "ten_year_yield_pct": 4.2,
+    "oil_usd": 110,
+    "copper_change_pct": 10,
+    "gold_change_pct": 0,
+    "usd_cad": 1.20,
+    "market_return_pct": 5
+  }
+}
