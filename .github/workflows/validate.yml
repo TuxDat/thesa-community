@@ -18,5 +18,16 @@ jobs:
           node-version: 20
       - name: Validate scenarios
         run: node scripts/validate.mjs
-      - name: Test calculators and rules
+      - name: Check dashboard cards follow the rules
+        run: node scripts/check-cards.mjs
+      - name: Test calculators, rules and cards
         run: node --test
+      - name: Install the card playground
+        working-directory: playground
+        run: npm install --no-audit --no-fund
+      - name: Render every card on every sample portfolio
+        working-directory: playground
+        run: npm test
+      - name: Build the card playground
+        working-directory: playground
+        run: npm run build
