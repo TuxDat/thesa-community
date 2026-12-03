@@ -1,0 +1,22 @@
+name: Check scenarios and calculators
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Validate scenarios
+        run: node scripts/validate.mjs
+      - name: Test calculators and rules
+        run: node --test
