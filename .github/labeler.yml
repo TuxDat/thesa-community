@@ -1,0 +1,13 @@
+# Which label a pull request gets, based on the files it changes.
+scenario:
+  - changed-files:
+      - any-glob-to-any-file: "scenarios/**"
+calculator:
+  - changed-files:
+      - any-glob-to-any-file: ["calculators/**", "test/**"]
+documentation:
+  - changed-files:
+      - any-glob-to-any-file: ["*.md", "scenarios/LICENSE.md"]
+automation:
+  - changed-files:
+      - any-glob-to-any-file: [".github/**", "scripts/**", "package.json"]
