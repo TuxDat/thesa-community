@@ -37,6 +37,7 @@ jobs:
               ["needs-approval", "fbca04", "Waiting for a maintainer to let the check run"],
               ["stale", "bfbfbf", "No activity for a while"],
               ["keep-open", "000000", "Never close automatically"],
+              ["design", "8fcc3a", "A suggested design change, mockup or UI idea"],
             ];
             const { owner, repo } = context.repo;
             for (const [name, color, description] of labels) {
