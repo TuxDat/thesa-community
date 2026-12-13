@@ -40,6 +40,12 @@ The Thesa app itself is not in this repository.
 
 Copper and gold are stored as a change from today's price, so a scenario stays meaningful as metals move.
 
+## Suggest a design
+
+Have an idea for how a screen in Thesa could look or work better? [Open a design issue](../../issues/new?template=design.yml) with a sketch, an annotated screenshot, a Figma link or just words. No coding needed. Please use the sample portfolio at [trythesa.com/demo](https://trythesa.com/demo) for screenshots, never your real holdings.
+
+Small feature ideas are best posted on [trythesa.com/community](https://trythesa.com/community), where others can vote on them.
+
 ## Add a scenario
 
 - **No coding:** build it in the Macro Simulator at trythesa.com and press **Share this scenario with the community**, or [open a scenario issue](../../issues/new/choose).

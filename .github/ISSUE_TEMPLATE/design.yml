@@ -1,0 +1,64 @@
+name: Suggest a design change (no coding needed)
+description: Share a mockup, sketch or written idea for how a Thesa screen could look or work better.
+title: "Design: "
+labels: [design]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make Thesa easier to use. Sketches, screenshots with notes, Figma links and plain words are all welcome.
+
+        **Please use sample data only.** Never post screenshots that show your real holdings, balances or account details. The demo at trythesa.com/demo has a sample portfolio you can screenshot freely.
+
+        Small feature ideas that don't need a design are best posted on [trythesa.com/community](https://trythesa.com/community), where others can vote on them.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Thesa?
+      options:
+        - Landing page (trythesa.com)
+        - Dashboard / summary
+        - Holdings list
+        - A stock's detail page
+        - Dividends
+        - Risk X-ray / Macro Simulator
+        - Investment thesis
+        - Import (screenshot or CSV)
+        - Mobile layout
+        - Free calculators
+        - Something else
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's not working today?
+      description: What is confusing, slow, cluttered or missing? A sentence or two is enough.
+      placeholder: On my phone I can't tell which holdings lost money today without opening each one.
+    validations: { required: true }
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Your idea
+      description: Describe the change. You can paste or drag images straight into this box.
+      placeholder: Show a small red or green arrow next to each holding in the list...
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes:
+      label: Link to a mockup (optional)
+      description: Figma, Excalidraw, a public image link or similar.
+      placeholder: https://www.figma.com/...
+  - type: textarea
+    id: inspiration
+    attributes:
+      label: Anything that inspired it? (optional)
+      description: Another app or site that does this well.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you submit
+      options:
+        - label: My images use sample data, not my real portfolio or account details.
+          required: true
+        - label: Thesa may use, change or build on this idea, with or without credit.
+          required: true

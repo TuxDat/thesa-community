@@ -8,7 +8,7 @@ Open the Macro Simulator at [trythesa.com](https://trythesa.com), set the dials,
 
 ## 2. Open an issue
 
-[Suggest a scenario](../../issues/new/choose) using the form, or report a calculator bug. Please never post account details or personal information in a public issue; email support@trythesa.com instead.
+[Suggest a scenario](../../issues/new/choose) using the form, [suggest a design change](../../issues/new?template=design.yml) with a sketch or mockup, or report a calculator bug. Please never post account details or personal information in a public issue; email support@trythesa.com instead.
 
 ## 3. Send a pull request
 
